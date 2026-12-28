@@ -11,9 +11,10 @@ out = pathlib.Path("output") / job.stem; out.mkdir(parents=True, exist_ok=True)
 ckpt = hf_hub_download("SG161222/RealVisXL_V5.0_Lightning", "RealVisXL_V5.0_Lightning_fp16.safetensors")
 NEG = "deformed, extra fingers, fused hands, bad anatomy, blurry, text, watermark, logo, modern objects, wristwatch, eyeglasses, zippers, cartoon, painting"
 t = time.time()
+hq = J.get("mode") == "hq" or bool(s.get("negative"))   # cfg>1 doubles the work; only when a negative is needed
 sd = StableDiffusion(model_path=ckpt, wtype="q8_0", n_threads=4)
 img = sd.generate_image(prompt=f'{s["prompt"]}. {J.get("style", "")}', negative_prompt=NEG + ", " + s.get("negative", ""),
-    width=1344, height=768, sample_steps=7, cfg_scale=1.8, sample_method="dpm++2m", scheduler="karras",
+    width=1024, height=576, sample_steps=7 if hq else 5, cfg_scale=1.8 if hq else 1.0, sample_method="dpm++2m", scheduler="karras",
     seed=s.get("seed", J.get("seed", 1234) + i), vae_tiling=True)[0].convert("RGB")
 del sd
 print("generated in", round(time.time() - t), "s", flush=True)
