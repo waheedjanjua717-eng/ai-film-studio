@@ -1,0 +1,38 @@
+{
+ "style": "photorealistic cinematic film still, 35mm, natural light, rich detail, ancient Mediterranean, historically grounded",
+ "seed": 1234,
+ "shots": [
+  {
+   "id": "s1",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her"
+  },
+  {
+   "id": "s2",
+   "prompt": "Night at an ancient stone harbour, a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe with a dark hood boarding a wooden ship, a few worried followers holding torches, wide shot"
+  },
+  {
+   "id": "s3",
+   "prompt": "Sunny North African beach, in the foreground a large brown and white cowhide with hair spread flat on the sand, behind it stands a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe facing an old North African chief with a long grey beard and a plain undyed beige wool cloak, wide shot, both standing",
+   "seed": 780,
+   "negative": "purple cloak on man, sitting, blanket"
+  },
+  {
+   "id": "s4",
+   "prompt": "Aerial view of a bare rocky hill beside the blue sea, one very long thin brown leather cord laid on the ground in a huge loop encircling the whole hill, only five tiny workers holding the cord",
+   "seed": 781,
+   "negative": "crowd, army, rows of people, buildings"
+  },
+  {
+   "id": "s5",
+   "prompt": "Aerial view of the ancient circular war harbour of Carthage: a ring shaped basin of blue water, a small round island in its centre, dozens of wooden oared galleys docked in stone ship sheds around the water, low sandstone city around it, golden hour",
+   "seed": 782,
+   "negative": "dense city on island, white modern houses, motorboat, roads"
+  },
+  {
+   "id": "s6",
+   "prompt": "Ancient city burning under dark smoke, Roman Republican legionaries of 146 BC in the foreground: open faced bronze Montefortino helmets with a small knob, chain mail shirts, large curved oval wooden scutum shields, short swords, faces clearly visible, no gore",
+   "seed": 783,
+   "negative": "closed helmet, face covered, knight, plate armour, medieval, fantasy, black cape"
+  }
+ ]
+}

@@ -9,10 +9,10 @@ job = pathlib.Path(sys.argv[1]); J = json.loads(job.read_text())
 i, s = next((i, s) for i, s in enumerate(J["shots"]) if s["id"] == sys.argv[2])
 out = pathlib.Path("output") / job.stem; out.mkdir(parents=True, exist_ok=True)
 ckpt = hf_hub_download("SG161222/RealVisXL_V5.0_Lightning", "RealVisXL_V5.0_Lightning_fp16.safetensors")
-NEG = "deformed, extra fingers, fused hands, bad anatomy, blurry, text, watermark, logo, modern objects, cartoon, painting"
+NEG = "deformed, extra fingers, fused hands, bad anatomy, blurry, text, watermark, logo, modern objects, wristwatch, eyeglasses, zippers, cartoon, painting"
 t = time.time()
 sd = StableDiffusion(model_path=ckpt, wtype="q8_0", n_threads=4)
-img = sd.generate_image(prompt=f'{s["prompt"]}. {J.get("style", "")}', negative_prompt=s.get("negative", NEG),
+img = sd.generate_image(prompt=f'{s["prompt"]}. {J.get("style", "")}', negative_prompt=NEG + ", " + s.get("negative", ""),
     width=1344, height=768, sample_steps=7, cfg_scale=1.8, sample_method="dpm++2m", scheduler="karras",
     seed=s.get("seed", J.get("seed", 1234) + i), vae_tiling=True)[0].convert("RGB")
 del sd
