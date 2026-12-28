@@ -1,0 +1,30 @@
+{
+ "style": "photorealistic cinematic film still, 35mm, natural light, rich detail, ancient Mediterranean, historically grounded",
+ "seed": 1234,
+ "shots": [
+  {
+   "id": "s1",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her"
+  },
+  {
+   "id": "s2",
+   "prompt": "Night at an ancient stone harbour, a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe with a dark hood boarding a wooden ship, a few worried followers holding torches, wide shot"
+  },
+  {
+   "id": "s3",
+   "prompt": "Sunny North African beach, a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe talking with an old bearded local chief in woven wool clothes, a brown ox hide lying flat on the sand between them, medium shot"
+  },
+  {
+   "id": "s4",
+   "prompt": "Wide aerial view of a rocky hill beside the blue sea, many people in plain tunics laying one long thin brown leather strip on the ground around the hill"
+  },
+  {
+   "id": "s5",
+   "prompt": "Aerial view of ancient Carthage, a large circular military harbour with a round island in the middle, wooden galleys, white stone houses, golden hour"
+  },
+  {
+   "id": "s6",
+   "prompt": "Ancient city burning under dark smoke, Roman Republic soldiers with bronze helmets and chain mail in the foreground, grim faces, no gore"
+  }
+ ]
+}
