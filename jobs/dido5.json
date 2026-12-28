@@ -1,0 +1,16 @@
+{
+ "mode": "fast",
+ "style": "photorealistic cinematic film still, 35mm, natural light, rich detail, ancient Mediterranean, historically grounded",
+ "seed": 1234,
+ "shots": [
+  {
+   "id": "s1",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her"
+  },
+  {
+   "id": "s5",
+   "prompt": "Aerial view of the ancient circular war harbour of Carthage: a ring shaped basin of blue water, a small round island in its centre, dozens of wooden oared galleys docked in stone ship sheds around the water, low sandstone city around it, golden hour",
+   "seed": 782
+  }
+ ]
+}

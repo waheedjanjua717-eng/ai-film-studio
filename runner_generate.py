@@ -15,8 +15,8 @@ hq = J.get("mode") == "hq" or bool(s.get("negative"))   # cfg>1 doubles the work
 t = time.time()
 sd = StableDiffusion(model_path=ckpt, taesd_path=tae, wtype="q8_0", n_threads=4)
 img = sd.generate_image(prompt=f'{s["prompt"]}. {J.get("style", "")}', negative_prompt=NEG + ", " + s.get("negative", ""),
-    width=1024, height=576, sample_steps=6 if hq else 4, cfg_scale=1.8 if hq else 1.0, sample_method="dpm++2m",
+    width=1024, height=576, sample_steps=7 if hq else 6, cfg_scale=1.8 if hq else 1.0, sample_method="dpm++2m",
     scheduler="karras", seed=s.get("seed", J.get("seed", 1234) + i))[0].convert("RGB")
-img = img.resize((2304, 1296), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
+img = img.resize((2304, 1296), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=3))
 img.save(out / f'{s["id"]}.jpg', quality=94)
 print(s["id"], "total", round(time.time() - t), "s")
