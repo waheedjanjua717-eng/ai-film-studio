@@ -1,0 +1,43 @@
+{
+ "mode": "fast",
+ "style": "photorealistic cinematic film still, 35mm, natural light, rich detail, ancient Mediterranean, historically grounded",
+ "seed": 1234,
+ "shots": [
+  {
+   "id": "a",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her",
+   "seed": 1234,
+   "steps": 6,
+   "cfg": 1.0,
+   "method": "euler",
+   "scheduler": "sgm_uniform"
+  },
+  {
+   "id": "b",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her",
+   "seed": 1234,
+   "steps": 6,
+   "cfg": 1.0,
+   "method": "euler_a",
+   "scheduler": "karras"
+  },
+  {
+   "id": "c",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her",
+   "seed": 1234,
+   "steps": 6,
+   "cfg": 1.8,
+   "method": "dpm++2m",
+   "scheduler": "karras"
+  },
+  {
+   "id": "d",
+   "prompt": "Close-up portrait of a Phoenician queen aged 30, olive skin, dark braided hair, gold hoop earrings, deep purple linen robe, standing on the right side of a wooden ship deck at sunset, calm sea, ancient Phoenician merchant ship with a carved horse head prow behind her",
+   "seed": 1234,
+   "steps": 6,
+   "cfg": 1.5,
+   "method": "euler",
+   "scheduler": "sgm_uniform"
+  }
+ ]
+}
